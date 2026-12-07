@@ -1,0 +1,47 @@
+{
+  "name": "scylladb",
+  "displayName": "ScyllaDB",
+  "version": "1.1.0",
+  "description": "Official Claude plugin for ScyllaDB (Skills). Connect to ScyllaDB Cloud, design CQL schemas, implement Vector Search and full-text search, use the DynamoDB-compatible API (Alternator), run ScyllaDB on Kubernetes, manage clusters through the ScyllaDB Cloud MCP server, and benchmark ScyllaDB Cloud with cassandra-stress.",
+  "author": {
+    "name": "ScyllaDB",
+    "email": "support@scylladb.com",
+    "url": "https://www.scylladb.com"
+  },
+  "homepage": "https://www.scylladb.com/product/scylladb-cloud/",
+  "privacyPolicyUrl": "https://www.scylladb.com/privacy/",
+  "repository": "https://github.com/scylladb/agent-skills",
+  "license": "Apache-2.0",
+  "keywords": [
+    "scylla",
+    "scylladb",
+    "database",
+    "nosql",
+    "cql",
+    "scylladb cloud",
+    "data modeling",
+    "vector search",
+    "full-text search",
+    "semantic search",
+    "rag",
+    "alternator",
+    "dynamodb",
+    "kubernetes",
+    "scylladb operator",
+    "mcp",
+    "benchmark",
+    "load testing",
+    "cassandra-stress"
+  ],
+  "skills": "./skills/",
+  "userConfig": {
+    "scylladb_cloud_api_token": {
+      "type": "string",
+      "title": "ScyllaDB Cloud API token",
+      "description": "Personal API token for the ScyllaDB Cloud MCP server. Create it in ScyllaDB Cloud under Settings > Personal Tokens. Leave empty if you do not use ScyllaDB Cloud.",
+      "required": false,
+      "sensitive": true
+    }
+  },
+  "mcpServers": "./.mcp.json"
+}
